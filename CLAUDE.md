@@ -21,6 +21,8 @@ $PY -I scripts/brand.py             # icon.png, apple-icon.png, [lang]/opengraph
 ```
 `node_modules` → symlink to `~/Desktop/nudes/node_modules`. Code copied from ~/Desktop/brooklyn. Playwright: `http://127.0.0.1:3056`.
 
+GitHub: plvn-code/laima (public, `~/.local/bin/gh`). Vercel: vladgogal account, project **laima-co** (framework nextjs + SSO off set via API PATCH /v9/projects). Deploy: `vercel --global-config ~/.vercel-crm deploy --prod --yes`, then **re-point the alias**: `vercel --global-config ~/.vercel-crm alias set <deployment url> laima-co.vercel.app` → https://laima-co.vercel.app (laima.vercel.app belongs to someone else; deployment URLs start with `laima-…`). CLI deploys only. Env NEXT_PUBLIC_SITE_URL=https://laima-co.vercel.app; noindex until launch. Commit + push + deploy after each finished task.
+
 ## i18n
 - `src/middleware.ts`: un-prefixed paths are rewritten to `/ru/…`, `/kz/…` passes, `/ru/…` 308 → clean URL. App tree `src/app/[lang]/…` (root layout lives there; `<html lang="ru|kk">`).
 - `src/lib/i18n.ts` — `tr(lang, ru, kz)`, `lp(lang, path)`, `basePath`. Client: `useLang()` from `src/lib/lang.tsx` → `{ lang, t, lp }`.

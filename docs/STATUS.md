@@ -6,7 +6,7 @@
 - Home, catalogue (categories, size + fabric filters, sorting, search in both languages), product page (colours, sets by pieces, «Подберите мне» / «По моим меркам», WhatsApp order), about, info (how to order, delivery & payment, their size chart, contacts), bag → order form → text to WhatsApp, wishlist, 404, logo traced from the avatar, favicon, link preview.
 
 ## Next
-- GitHub / Vercel — not created yet (ask the user).
+- Live: https://laima-co.vercel.app (RU) · https://laima-co.vercel.app/kz (KZ) — Vercel project laima-co, vladgogal. GitHub: github.com/plvn-code/laima. noindex until the real domain.
 - Telegram bot for orders (optional).
 
 ## Questions for the client
