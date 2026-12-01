@@ -1,0 +1,2695 @@
+{
+ "products": [
+  {
+   "slug": "plate-rubashka-belyi-vorotnik",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Платье-рубашка с белым воротником",
+    "kz": "Ақ жағалы көйлек-жейде"
+   },
+   "price": 65000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье-рубашка миди с контрастным белым воротником, белыми манжетами и поясом. Пышная юбка, мягкая посадка — для каждого дня и особых встреч.",
+    "kz": "Контрасты ақ жағасы, ақ манжеттері мен белбеуі бар миди көйлек-жейде. Кең етек, жұмсақ пішім — күнделікті киюге де, ерекше кездесуге де."
+   },
+   "details": [
+    {
+     "ru": "Голубая расцветка — вискоза с хлопком",
+     "kz": "Көгілдір түсі — вискоза мен мақта"
+    },
+    {
+     "ru": "Пояс в комплекте",
+     "kz": "Белбеуі бар"
+    }
+   ],
+   "colors": [
+    {
+     "id": "terracotta",
+     "name": {
+      "ru": "Терракота в цветочек",
+      "kz": "Гүлді терракота"
+     },
+     "hex": "#9b3326",
+     "photos": [
+      "DgXtrJDoKkj_f1",
+      "DgXtrJDoKkj_f2",
+      "DgXtrJDoKkj_f5",
+      "DgXtrJDoKkj_0"
+     ]
+    },
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Голубое с розами",
+      "kz": "Раушанды көгілдір"
+     },
+     "hex": "#7fa6c9",
+     "photos": [
+      "DgXtKOpI6W-_f0",
+      "DgXtKOpI6W-_f5",
+      "DgXtew0CMQT_0",
+      "DgXtew0CMQT_2",
+      "DgXtKOpI6W-_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DgXtrJDoKkj_f1",
+    "DgXtrJDoKkj_f2",
+    "DgXtrJDoKkj_f5",
+    "DgXtrJDoKkj_0",
+    "DgXtKOpI6W-_f0",
+    "DgXtKOpI6W-_f5",
+    "DgXtew0CMQT_0",
+    "DgXtew0CMQT_2",
+    "DgXtKOpI6W-_f7"
+   ],
+   "source": "DgXtrJDoKkj",
+   "date": "2026-11-30",
+   "isNew": true
+  },
+  {
+   "slug": "plate-viskoza-temno-sinee",
+   "cat": "dresses",
+   "fabric": "it_viscose",
+   "name": {
+    "ru": "Платье из итальянской вискозы, тёмно-синее",
+    "kz": "Италия вискозасынан көйлек, қою көк"
+   },
+   "price": 87500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Лаконичное тёмно-синее платье из итальянской натуральной вискозы с рукавами-фонариками и пышной юбкой миди.",
+    "kz": "Италияның табиғи вискозасынан тігілген қою көк көйлек: шам-жең және кең миди етек."
+   },
+   "details": [
+    {
+     "ru": "Натуральная вискоза, Италия",
+     "kz": "Табиғи вискоза, Италия"
+    },
+    {
+     "ru": "Рукава-фонарики",
+     "kz": "Шам-жең"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий",
+      "kz": "Қою көк"
+     },
+     "hex": "#1b2238",
+     "photos": [
+      "Dfw8dcdIA2K_f5",
+      "Dfw8dcdIA2K_f2",
+      "Dfw8dcdIA2K_f9",
+      "Dfw8dcdIA2K_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Dfw8dcdIA2K_f5",
+    "Dfw8dcdIA2K_f2",
+    "Dfw8dcdIA2K_f9",
+    "Dfw8dcdIA2K_f3"
+   ],
+   "source": "Dfw8dcdIA2K",
+   "date": "2026-11-15",
+   "isNew": true
+  },
+  {
+   "slug": "plate-viskoza-chernoe-print",
+   "cat": "dresses",
+   "fabric": "it_viscose",
+   "name": {
+    "ru": "Платье из итальянской вискозы, чёрное с принтом",
+    "kz": "Италия вискозасынан көйлек, өрнекті қара"
+   },
+   "price": 87500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Чёрное платье из итальянской натуральной вискозы с нежным принтом, рукавами-фонариками и юбкой миди.",
+    "kz": "Нәзік өрнегі бар қара көйлек: Италияның табиғи вискозасы, шам-жең, миди етек."
+   },
+   "details": [
+    {
+     "ru": "Натуральная вискоза, Италия",
+     "kz": "Табиғи вискоза, Италия"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный с принтом",
+      "kz": "Өрнекті қара"
+     },
+     "hex": "#151515",
+     "photos": [
+      "Dftvws9o5LH_f1",
+      "Dftvws9o5LH_f3",
+      "Dftvws9o5LH_f5",
+      "Dftvws9o5LH_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dftvws9o5LH_f1",
+    "Dftvws9o5LH_f3",
+    "Dftvws9o5LH_f5",
+    "Dftvws9o5LH_f8"
+   ],
+   "source": "Dftvws9o5LH",
+   "date": "2026-11-14",
+   "isNew": true
+  },
+  {
+   "slug": "plate-viskoza-molochnoe",
+   "cat": "dresses",
+   "fabric": "it_viscose",
+   "name": {
+    "ru": "Платье из итальянской вискозы, молочное",
+    "kz": "Италия вискозасынан көйлек, сүт түсті"
+   },
+   "price": 87500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Светлое молочное платье из итальянской натуральной вискозы: объёмные рукава и мягкая юбка миди.",
+    "kz": "Италияның табиғи вискозасынан сүт түсті жеңіл көйлек: көлемді жең, жұмсақ миди етек."
+   },
+   "details": [
+    {
+     "ru": "Натуральная вискоза, Италия",
+     "kz": "Табиғи вискоза, Италия"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочный",
+      "kz": "Сүт түсті"
+     },
+     "hex": "#efe7d8",
+     "photos": [
+      "Dfr-rbCInzq_f7",
+      "Dfr-rbCInzq_f3",
+      "Dfr-rbCInzq_f8",
+      "Dfr-rbCInzq_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "Dfr-rbCInzq_f7",
+    "Dfr-rbCInzq_f3",
+    "Dfr-rbCInzq_f8",
+    "Dfr-rbCInzq_f1"
+   ],
+   "source": "Dfr-rbCInzq",
+   "date": "2026-11-13",
+   "isNew": true
+  },
+  {
+   "slug": "plate-viskoza-s-vorotnikom",
+   "cat": "dresses",
+   "fabric": "it_viscose",
+   "name": {
+    "ru": "Платье с воротником из итальянской вискозы",
+    "kz": "Италия вискозасынан жағалы көйлек"
+   },
+   "price": 97500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Платье из итальянской натуральной вискозы с отложным воротником, длинным рукавом и юбкой миди.",
+    "kz": "Италияның табиғи вискозасынан тігілген, жайма жағалы, ұзын жеңді миди көйлек."
+   },
+   "details": [
+    {
+     "ru": "Натуральная вискоза, Италия",
+     "kz": "Табиғи вискоза, Италия"
+    },
+    {
+     "ru": "Шьём по вашим меркам",
+     "kz": "Сіздің өлшеміңізге тігеміз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный с принтом",
+      "kz": "Өрнекті қара"
+     },
+     "hex": "#151515",
+     "photos": [
+      "DfrKFSAICk__f2",
+      "DfrKFSAICk__f3",
+      "DfrKFSAICk__f5",
+      "DfrKFSAICk__f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfrKFSAICk__f2",
+    "DfrKFSAICk__f3",
+    "DfrKFSAICk__f5",
+    "DfrKFSAICk__f8"
+   ],
+   "source": "DfrKFSAICk_",
+   "date": "2026-11-13",
+   "isNew": true
+  },
+  {
+   "slug": "plate-viskoza-v-goroshek",
+   "cat": "dresses",
+   "fabric": "it_viscose",
+   "name": {
+    "ru": "Платье в горошек из итальянской вискозы",
+    "kz": "Италия вискозасынан бұршақ өрнекті көйлек"
+   },
+   "price": 87500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Чёрное платье в мелкий горошек из итальянской вискозы: короткий объёмный рукав и юбка миди.",
+    "kz": "Италия вискозасынан ұсақ бұршақ өрнекті қара көйлек: қысқа көлемді жең, миди етек."
+   },
+   "details": [
+    {
+     "ru": "Вискоза, Италия",
+     "kz": "Вискоза, Италия"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный в горошек",
+      "kz": "Бұршақ өрнекті қара"
+     },
+     "hex": "#151515",
+     "photos": [
+      "DewfQINoVp4_f1",
+      "DewfQINoVp4_f6",
+      "DewfQINoVp4_f3",
+      "DewfQINoVp4_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DewfQINoVp4_f1",
+    "DewfQINoVp4_f6",
+    "DewfQINoVp4_f3",
+    "DewfQINoVp4_f8"
+   ],
+   "source": "DewfQINoVp4",
+   "date": "2026-10-21",
+   "isNew": false
+  },
+  {
+   "slug": "plate-hlopok-krasnoe-goroshek",
+   "cat": "dresses",
+   "fabric": "it_cotton",
+   "name": {
+    "ru": "Красное платье в горошек из итальянского хлопка",
+    "kz": "Италия мақтасынан бұршақ өрнекті қызыл көйлек"
+   },
+   "price": 65000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "46"
+   ],
+   "lead": {
+    "ru": "Яркое красное платье в белый горошек из итальянского хлопка: объёмные рукава, длина миди. Последнее платье — размер 46.",
+    "kz": "Италия мақтасынан ақ бұршақ өрнекті ашық қызыл көйлек: көлемді жең, миди ұзындық. Соңғы көйлек — 46 өлшем."
+   },
+   "details": [
+    {
+     "ru": "Хлопок, Италия",
+     "kz": "Мақта, Италия"
+    },
+    {
+     "ru": "Последнее в наличии — 46",
+     "kz": "Қоймада соңғысы — 46"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Красный в горошек",
+      "kz": "Бұршақ өрнекті қызыл"
+     },
+     "hex": "#c3141f",
+     "photos": [
+      "DewwfHdIkks_f1",
+      "DewwfHdIkks_f5",
+      "DewwfHdIkks_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DewwfHdIkks_f1",
+    "DewwfHdIkks_f5",
+    "DewwfHdIkks_f7"
+   ],
+   "source": "DewwfHdIkks",
+   "date": "2026-10-21",
+   "isNew": false
+  },
+  {
+   "slug": "plate-krasnoe-goroshek-hlopok",
+   "cat": "dresses",
+   "fabric": "it_cotton",
+   "name": {
+    "ru": "Платье из итальянского хлопка, малиновое в горошек",
+    "kz": "Италия мақтасынан көйлек, бұршақ өрнекті таңқурай түсті"
+   },
+   "price": 65000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Платье из итальянского хлопка в горошек с длинным рукавом и юбкой миди — свободное и лёгкое.",
+    "kz": "Италия мақтасынан ұзын жеңді, миди етекті бұршақ өрнекті көйлек — еркін әрі жеңіл."
+   },
+   "details": [
+    {
+     "ru": "Хлопок, Италия",
+     "kz": "Мақта, Италия"
+    }
+   ],
+   "colors": [
+    {
+     "id": "raspberry",
+     "name": {
+      "ru": "Малиновый в горошек",
+      "kz": "Таңқурай түсті"
+     },
+     "hex": "#c2163b",
+     "photos": [
+      "Dc0smVnIAKy_f1",
+      "Dc0smVnIAKy_f2",
+      "Dc0smVnIAKy_f8",
+      "Dc0smVnIAKy_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc0smVnIAKy_f1",
+    "Dc0smVnIAKy_f2",
+    "Dc0smVnIAKy_f8",
+    "Dc0smVnIAKy_f9"
+   ],
+   "source": "Dc0smVnIAKy",
+   "date": "2026-09-03",
+   "isNew": false
+  },
+  {
+   "slug": "plate-krep-shifon",
+   "cat": "dresses",
+   "fabric": "crepe_chiffon",
+   "name": {
+    "ru": "Платье из итальянского креп-шифона",
+    "kz": "Италия креп-шифонынан көйлек"
+   },
+   "price": 78000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "44/46",
+    "48",
+    "50"
+   ],
+   "lead": {
+    "ru": "Струящееся платье макси из итальянского креп-шифона в насыщенном бордовом цвете с мелким узором.",
+    "kz": "Италия креп-шифонынан тігілген, ұсақ өрнекті қанық бордо түсті ұзын көйлек."
+   },
+   "details": [
+    {
+     "ru": "Креп-шифон, Италия",
+     "kz": "Креп-шифон, Италия"
+    }
+   ],
+   "colors": [
+    {
+     "id": "burgundy",
+     "name": {
+      "ru": "Бордо с узором",
+      "kz": "Өрнекті бордо"
+     },
+     "hex": "#8a1a22",
+     "photos": [
+      "DeO9LYVMf3q_f6",
+      "DeO9LYVMf3q_f3",
+      "DeO9LYVMf3q_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DeO9LYVMf3q_f6",
+    "DeO9LYVMf3q_f3",
+    "DeO9LYVMf3q_f9"
+   ],
+   "source": "DeO9LYVMf3q",
+   "date": "2026-10-08",
+   "isNew": false
+  },
+  {
+   "slug": "plate-len-polosku",
+   "cat": "dresses",
+   "fabric": "it_linen",
+   "name": {
+    "ru": "Платье из итальянского льна в полоску",
+    "kz": "Италия зығырынан жолақты көйлек"
+   },
+   "price": 125000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "46",
+    "48",
+    "50"
+   ],
+   "lead": {
+    "ru": "Платье из итальянского льна в розово-белую полоску с объёмными рукавами — лёгкое, дышащее, на тёплые дни.",
+    "kz": "Италия зығырынан қызғылт-ақ жолақты, көлемді жеңді көйлек — жеңіл, ауа өткізеді, жылы күндерге."
+   },
+   "details": [
+    {
+     "ru": "Лён, Италия",
+     "kz": "Зығыр, Италия"
+    }
+   ],
+   "colors": [
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Розовая полоска",
+      "kz": "Қызғылт жолақ"
+     },
+     "hex": "#c4577d",
+     "photos": [
+      "DdMWRJ4oQDC_f5",
+      "DdMWRJ4oQDC_f0",
+      "DdMWRJ4oQDC_f9",
+      "DdMWRJ4oQDC_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DdMWRJ4oQDC_f5",
+    "DdMWRJ4oQDC_f0",
+    "DdMWRJ4oQDC_f9",
+    "DdMWRJ4oQDC_f3"
+   ],
+   "source": "DdMWRJ4oQDC",
+   "date": "2026-09-12",
+   "isNew": false
+  },
+  {
+   "slug": "plate-shelk-cvetochnyi",
+   "cat": "dresses",
+   "fabric": "it_silk",
+   "name": {
+    "ru": "Платье из итальянского шёлка",
+    "kz": "Италия жібегінен көйлек"
+   },
+   "price": 93500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье макси из итальянского шёлка в мелкий цветочный принт: объёмный рукав и мягкие складки юбки.",
+    "kz": "Италия жібегінен тігілген ұсақ гүлді ұзын көйлек: көлемді жең және жұмсақ қатпарлы етек."
+   },
+   "details": [
+    {
+     "ru": "Шёлк, Италия",
+     "kz": "Жібек, Италия"
+    },
+    {
+     "ru": "Made in Kazakhstan",
+     "kz": "Made in Kazakhstan"
+    }
+   ],
+   "colors": [
+    {
+     "id": "caramel",
+     "name": {
+      "ru": "Карамель в цветочек",
+      "kz": "Гүлді карамель"
+     },
+     "hex": "#a8744a",
+     "photos": [
+      "DbTEKn1o9sC_f3",
+      "DbTEKn1o9sC_f4",
+      "DbTEKn1o9sC_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DbTEKn1o9sC_f3",
+    "DbTEKn1o9sC_f4",
+    "DbTEKn1o9sC_f8"
+   ],
+   "source": "DbTEKn1o9sC",
+   "date": "2026-07-27",
+   "isNew": false
+  },
+  {
+   "slug": "plate-hlopok-limony",
+   "cat": "dresses",
+   "fabric": "it_cotton",
+   "name": {
+    "ru": "Платье-рубашка из итальянского хлопка с лимонами",
+    "kz": "Италия мақтасынан лимон өрнекті көйлек-жейде"
+   },
+   "price": 93750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Летнее платье-рубашка из итальянского хлопка с принтом лимонов: отложной воротник, пуговицы, пояс и пышная юбка.",
+    "kz": "Италия мақтасынан лимон өрнекті жазғы көйлек-жейде: жайма жаға, түймелер, белбеу және кең етек."
+   },
+   "details": [
+    {
+     "ru": "Хлопок, Италия",
+     "kz": "Мақта, Италия"
+    }
+   ],
+   "colors": [
+    {
+     "id": "lemon",
+     "name": {
+      "ru": "Лимоны",
+      "kz": "Лимон"
+     },
+     "hex": "#f1df8a",
+     "photos": [
+      "Db8LCRmoit5_f5",
+      "Db8LCRmoit5_f6",
+      "Db8LCRmoit5_f7",
+      "Db8LCRmoit5_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Db8LCRmoit5_f5",
+    "Db8LCRmoit5_f6",
+    "Db8LCRmoit5_f7",
+    "Db8LCRmoit5_f9"
+   ],
+   "source": "Db8LCRmoit5",
+   "date": "2026-08-12",
+   "isNew": false
+  },
+  {
+   "slug": "plate-hlopok-goroshek-beloe",
+   "cat": "dresses",
+   "fabric": "it_cotton",
+   "name": {
+    "ru": "Белое платье в горошек из итальянского хлопка",
+    "kz": "Италия мақтасынан бұршақ өрнекті ақ көйлек"
+   },
+   "price": 93750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье-рубашка из итальянского хлопка: белый с мелким горошком, отложной воротник, пояс и пышная юбка миди.",
+    "kz": "Италия мақтасынан көйлек-жейде: ұсақ бұршақ өрнекті ақ, жайма жаға, белбеу және кең миди етек."
+   },
+   "details": [
+    {
+     "ru": "Хлопок, Италия",
+     "kz": "Мақта, Италия"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Белый в горошек",
+      "kz": "Бұршақ өрнекті ақ"
+     },
+     "hex": "#f3f1ec",
+     "photos": [
+      "DcoS78uI-Sn_f5",
+      "DcoS78uI-Sn_f3",
+      "DcoS78uI-Sn_f6",
+      "DcoS78uI-Sn_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DcoS78uI-Sn_f5",
+    "DcoS78uI-Sn_f3",
+    "DcoS78uI-Sn_f6",
+    "DcoS78uI-Sn_f8"
+   ],
+   "source": "DcoS78uI-Sn",
+   "date": "2026-08-29",
+   "isNew": false
+  },
+  {
+   "slug": "plate-hlopok-molochnoe-rozovoe",
+   "cat": "dresses",
+   "fabric": "it_cotton",
+   "name": {
+    "ru": "Платье-рубашка из итальянского хлопка, нежно-розовое",
+    "kz": "Италия мақтасынан нәзік қызғылт көйлек-жейде"
+   },
+   "price": 93750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Нежное платье-рубашка из итальянского хлопка с мелким узором, поясом и пышной юбкой.",
+    "kz": "Италия мақтасынан ұсақ өрнекті, белбеулі, кең етекті нәзік көйлек-жейде."
+   },
+   "details": [
+    {
+     "ru": "Хлопок, Италия",
+     "kz": "Мақта, Италия"
+    },
+    {
+     "ru": "Размеры: S, M",
+     "kz": "Өлшемдері: S, M"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blush",
+     "name": {
+      "ru": "Нежно-розовый",
+      "kz": "Нәзік қызғылт"
+     },
+     "hex": "#f1dde0",
+     "photos": [
+      "Dcq7eCYIxlL_f4",
+      "Dcq7eCYIxlL_f5",
+      "Dcq7eCYIxlL_f7",
+      "Dcq7eCYIxlL_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dcq7eCYIxlL_f4",
+    "Dcq7eCYIxlL_f5",
+    "Dcq7eCYIxlL_f7",
+    "Dcq7eCYIxlL_f9"
+   ],
+   "source": "Dcq7eCYIxlL",
+   "date": "2026-08-30",
+   "isNew": false
+  },
+  {
+   "slug": "plate-hlopok-goluboe-cvety",
+   "cat": "dresses",
+   "fabric": "it_cotton",
+   "name": {
+    "ru": "Платье-рубашка из итальянского хлопка, голубое в цветочек",
+    "kz": "Италия мақтасынан гүлді көгілдір көйлек-жейде"
+   },
+   "price": 93750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье-рубашка из итальянского хлопка в голубой цветочный принт с коротким рукавом и широкой юбкой.",
+    "kz": "Италия мақтасынан көгілдір гүлді, қысқа жеңді, кең етекті көйлек-жейде."
+   },
+   "details": [
+    {
+     "ru": "Хлопок, Италия",
+     "kz": "Мақта, Италия"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Голубой в цветочек",
+      "kz": "Гүлді көгілдір"
+     },
+     "hex": "#9fb4d6",
+     "photos": [
+      "DbiPMeCoTIh_f5",
+      "DbiPMeCoTIh_f6",
+      "DbiPMeCoTIh_f2",
+      "DbiPMeCoTIh_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DbiPMeCoTIh_f5",
+    "DbiPMeCoTIh_f6",
+    "DbiPMeCoTIh_f2",
+    "DbiPMeCoTIh_f9"
+   ],
+   "source": "DbiPMeCoTIh",
+   "date": "2026-08-02",
+   "isNew": false
+  },
+  {
+   "slug": "plate-shifon-goroshek",
+   "cat": "dresses",
+   "fabric": "chiffon",
+   "name": {
+    "ru": "Платье из шифона в горошек",
+    "kz": "Шифоннан бұршақ өрнекті көйлек"
+   },
+   "price": 65000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "46"
+   ],
+   "lead": {
+    "ru": "Платье из шифона на подкладке: крупный горошек, бант у ворота и длинные рукава. Пошив — 3–4 дня.",
+    "kz": "Астарлы шифон көйлек: ірі бұршақ өрнек, жағасында бантик, ұзын жең. Тігу мерзімі — 3–4 күн."
+   },
+   "details": [
+    {
+     "ru": "Шифон с подкладом",
+     "kz": "Астарлы шифон"
+    },
+    {
+     "ru": "Пошив 3–4 дня",
+     "kz": "Тігу 3–4 күн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный в горошек",
+      "kz": "Бұршақ өрнекті қара"
+     },
+     "hex": "#151515",
+     "photos": [
+      "DdBnptZoYCK_f7",
+      "DdBnptZoYCK_f5",
+      "DdBnptZoYCK_f2",
+      "DcbQh7-ov1Y_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DdBnptZoYCK_f7",
+    "DdBnptZoYCK_f5",
+    "DdBnptZoYCK_f2",
+    "DcbQh7-ov1Y_f1"
+   ],
+   "source": "DdBnptZoYCK",
+   "date": "2026-09-08",
+   "isNew": false
+  },
+  {
+   "slug": "plate-rubashka-temno-sinii-print",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Платье-рубашка с принтом",
+    "kz": "Өрнекті көйлек-жейде"
+   },
+   "price": 55000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Удобное платье-рубашка миди с мелким принтом, отложным воротником и длинным рукавом — на каждый день.",
+    "kz": "Ұсақ өрнекті, жайма жағалы, ұзын жеңді ыңғайлы миди көйлек-жейде — күнделікті киюге."
+   },
+   "details": [
+    {
+     "ru": "Размеры: S, M, L",
+     "kz": "Өлшемдері: S, M, L"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий",
+      "kz": "Қою көк"
+     },
+     "hex": "#29304a",
+     "photos": [
+      "De9tCs7IyVa_f0",
+      "De9tCs7IyVa_f4",
+      "De9tCs7IyVa_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "De9tCs7IyVa_f0",
+    "De9tCs7IyVa_f4",
+    "De9tCs7IyVa_f7"
+   ],
+   "source": "De9tCs7IyVa",
+   "date": "2026-10-26",
+   "isNew": false
+  },
+  {
+   "slug": "plate-temno-sinee-cvety",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Платье в цветочек с длинным рукавом",
+    "kz": "Ұзын жеңді гүлді көйлек"
+   },
+   "price": 55000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Тёмно-синее платье макси в мелкий цветок: объёмный рукав, пояс-завязка и мягкая юбка.",
+    "kz": "Ұсақ гүлді қою көк ұзын көйлек: көлемді жең, байлама белбеу, жұмсақ етек."
+   },
+   "details": [
+    {
+     "ru": "Пояс-завязка",
+     "kz": "Байлама белбеу"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий в цветочек",
+      "kz": "Гүлді қою көк"
+     },
+     "hex": "#232846",
+     "photos": [
+      "DeZS0HxIjz3_f2",
+      "DeZS0HxIjz3_f1",
+      "DeZS0HxIjz3_f5",
+      "DeZS0HxIjz3_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DeZS0HxIjz3_f2",
+    "DeZS0HxIjz3_f1",
+    "DeZS0HxIjz3_f5",
+    "DeZS0HxIjz3_f9"
+   ],
+   "source": "DeZS0HxIjz3",
+   "date": "2026-10-12",
+   "isNew": false
+  },
+  {
+   "slug": "plate-hlopok-shelk-poyas",
+   "cat": "dresses",
+   "fabric": "cotton_silk",
+   "name": {
+    "ru": "Платье из хлопка и шёлка с поясом",
+    "kz": "Мақта мен жібектен белбеулі көйлек"
+   },
+   "price": 55000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье-рубашка макси из хлопка с шёлком: мелкий узор, длинный рукав, кожаный пояс в образе.",
+    "kz": "Мақта мен жібектен ұзын көйлек-жейде: ұсақ өрнек, ұзын жең."
+   },
+   "details": [
+    {
+     "ru": "Хлопок и шёлк",
+     "kz": "Мақта мен жібек"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмный с узором",
+      "kz": "Өрнекті қою түс"
+     },
+     "hex": "#252a3c",
+     "photos": [
+      "DePO2UOIQ0e_f3",
+      "DePO2UOIQ0e_f4",
+      "DePO2UOIQ0e_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DePO2UOIQ0e_f3",
+    "DePO2UOIQ0e_f4",
+    "DePO2UOIQ0e_f9"
+   ],
+   "source": "DePO2UOIQ0e",
+   "date": "2026-10-08",
+   "isNew": false
+  },
+  {
+   "slug": "plate-temnoe-poyas-v-vyrez",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Платье с V-вырезом и поясом",
+    "kz": "V-мойынды белбеулі көйлек"
+   },
+   "price": 55000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье миди на запах с V-вырезом, длинным рукавом и поясом — подчёркивает талию.",
+    "kz": "V-мойынды, ұзын жеңді, белбеулі миди көйлек — белді әдемі көрсетеді."
+   },
+   "details": [
+    {
+     "ru": "Пояс",
+     "kz": "Белбеу"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмный с принтом",
+      "kz": "Өрнекті қою түс"
+     },
+     "hex": "#1d2030",
+     "photos": [
+      "DdlOeR3oMpn_f2",
+      "DdlOeR3oMpn_f4",
+      "DdlOeR3oMpn_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DdlOeR3oMpn_f2",
+    "DdlOeR3oMpn_f4",
+    "DdlOeR3oMpn_f9"
+   ],
+   "source": "DdlOeR3oMpn",
+   "date": "2026-09-22",
+   "isNew": false
+  },
+  {
+   "slug": "plate-poyas-temno-sinee",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Платье с поясом в мелкий цветок",
+    "kz": "Ұсақ гүлді белбеулі көйлек"
+   },
+   "price": 55000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье макси в мелкий цветок с V-вырезом, длинным рукавом и поясом.",
+    "kz": "Ұсақ гүлді, V-мойынды, ұзын жеңді, белбеулі ұзын көйлек."
+   },
+   "details": [
+    {
+     "ru": "Пояс",
+     "kz": "Белбеу"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий",
+      "kz": "Қою көк"
+     },
+     "hex": "#1f2438",
+     "photos": [
+      "Dd4G7PAoOpg_f2",
+      "Dd4G7PAoOpg_f6",
+      "Dd4G7PAoOpg_f4",
+      "Dd4G7PAoOpg_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd4G7PAoOpg_f2",
+    "Dd4G7PAoOpg_f6",
+    "Dd4G7PAoOpg_f4",
+    "Dd4G7PAoOpg_f9"
+   ],
+   "source": "Dd4G7PAoOpg",
+   "date": "2026-09-29",
+   "isNew": false
+  },
+  {
+   "slug": "plate-seroe-yarusnoe",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Платье с ярусной юбкой",
+    "kz": "Қабатты етекті көйлек"
+   },
+   "price": 55000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье макси с ярусной юбкой и длинным рукавом. Сошьём по вашим индивидуальным меркам.",
+    "kz": "Қабатты етекті, ұзын жеңді ұзын көйлек. Жеке өлшеміңізге тігеміз."
+   },
+   "details": [
+    {
+     "ru": "Пошив по индивидуальным меркам",
+     "kz": "Жеке өлшем бойынша тігу"
+    }
+   ],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Серый с узором",
+      "kz": "Өрнекті сұр"
+     },
+     "hex": "#6b6c6c",
+     "photos": [
+      "Dd1iivToCDE_f2",
+      "Dd1iivToCDE_f3",
+      "Dd1iivToCDE_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd1iivToCDE_f2",
+    "Dd1iivToCDE_f3",
+    "Dd1iivToCDE_f7"
+   ],
+   "source": "Dd1iivToCDE",
+   "date": "2026-09-28",
+   "isNew": false
+  },
+  {
+   "slug": "plate-sero-goluboe",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Платье макси с объёмным рукавом",
+    "kz": "Көлемді жеңді ұзын көйлек"
+   },
+   "price": 55000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Серо-голубое платье макси с объёмным рукавом, приталенным силуэтом и мягкой юбкой.",
+    "kz": "Көлемді жеңді, белге қонымды, жұмсақ етекті сұр-көгілдір ұзын көйлек."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "greyblue",
+     "name": {
+      "ru": "Серо-голубой",
+      "kz": "Сұр-көгілдір"
+     },
+     "hex": "#7d8a99",
+     "photos": [
+      "Ddq7zmNonww_f3",
+      "Ddq7zmNonww_f7",
+      "Ddq7zmNonww_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddq7zmNonww_f3",
+    "Ddq7zmNonww_f7",
+    "Ddq7zmNonww_f8"
+   ],
+   "source": "Ddq7zmNonww",
+   "date": "2026-09-24",
+   "isNew": false
+  },
+  {
+   "slug": "plate-temnoe-melkii-print",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Платье в мелкий принт",
+    "kz": "Ұсақ өрнекті көйлек"
+   },
+   "price": 55000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Тёмное платье макси с мелким принтом, длинным рукавом и пышной юбкой. Доставка по всему Казахстану.",
+    "kz": "Ұсақ өрнекті, ұзын жеңді, кең етекті қою түсті ұзын көйлек. Бүкіл Қазақстан бойынша жеткіземіз."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Тёмный с принтом",
+      "kz": "Өрнекті қою түс"
+     },
+     "hex": "#1d1d22",
+     "photos": [
+      "Ddlk69dIzEA_f8",
+      "Ddlk69dIzEA_f4",
+      "Ddlk69dIzEA_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddlk69dIzEA_f8",
+    "Ddlk69dIzEA_f4",
+    "Ddlk69dIzEA_f9"
+   ],
+   "source": "Ddlk69dIzEA",
+   "date": "2026-09-22",
+   "isNew": false
+  },
+  {
+   "slug": "plate-belyi-vorotnik-temno-sinee",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Тёмно-синее платье с белым воротничком",
+    "kz": "Ақ жағалы қою көк көйлек"
+   },
+   "price": 55000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "46",
+    "48",
+    "50"
+   ],
+   "lead": {
+    "ru": "Тёмно-синее платье в мелкий узор с белым воротничком, объёмными рукавами и юбкой миди.",
+    "kz": "Ұсақ өрнекті қою көк көйлек: ақ жаға, көлемді жең, миди етек."
+   },
+   "details": [
+    {
+     "ru": "Размеры: 46, 48, 50",
+     "kz": "Өлшемдері: 46, 48, 50"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий",
+      "kz": "Қою көк"
+     },
+     "hex": "#1f2442",
+     "photos": [
+      "DdhNYrko61c_f4",
+      "DdhNYrko61c_f0",
+      "DdhNYrko61c_f6",
+      "DdhNYrko61c_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdhNYrko61c_f4",
+    "DdhNYrko61c_f0",
+    "DdhNYrko61c_f6",
+    "DdhNYrko61c_f8"
+   ],
+   "source": "DdhNYrko61c",
+   "date": "2026-09-20",
+   "isNew": false
+  },
+  {
+   "slug": "plate-hlopok-kupra",
+   "cat": "dresses",
+   "fabric": "cotton_cupra",
+   "name": {
+    "ru": "Платье из хлопка с купрой",
+    "kz": "Мақта мен купрадан көйлек"
+   },
+   "price": 55000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье макси из хлопка с купрой: мягкая ткань с лёгким блеском, мелкий цветочный принт и длинный рукав.",
+    "kz": "Мақта мен купрадан ұзын көйлек: сәл жылтыры бар жұмсақ мата, ұсақ гүл өрнегі, ұзын жең."
+   },
+   "details": [
+    {
+     "ru": "Хлопок и купра",
+     "kz": "Мақта мен купра"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий в цветочек",
+      "kz": "Гүлді қою көк"
+     },
+     "hex": "#272b47",
+     "photos": [
+      "DdTn31WIR8U_f8",
+      "DdTn31WIR8U_f1",
+      "DdTn31WIR8U_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DdTn31WIR8U_f8",
+    "DdTn31WIR8U_f1",
+    "DdTn31WIR8U_f0"
+   ],
+   "source": "DdTn31WIR8U",
+   "date": "2026-09-15",
+   "isNew": false
+  },
+  {
+   "slug": "plate-rubashka-hlopok-serogolubaya",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Платье-рубашка из хлопка",
+    "kz": "Мақтадан көйлек-жейде"
+   },
+   "price": 45000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Свободное платье-рубашка из хлопка с мелким узором — лёгкое и удобное на каждый день.",
+    "kz": "Мақтадан ұсақ өрнекті еркін көйлек-жейде — жеңіл әрі ыңғайлы."
+   },
+   "details": [
+    {
+     "ru": "Хлопок",
+     "kz": "Мақта"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Голубой с узором",
+      "kz": "Өрнекті көгілдір"
+     },
+     "hex": "#a9b6cb",
+     "photos": [
+      "DdMWyw5IEbd_f1",
+      "DdMWyw5IEbd_f4",
+      "DdMWyw5IEbd_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdMWyw5IEbd_f1",
+    "DdMWyw5IEbd_f4",
+    "DdMWyw5IEbd_f8"
+   ],
+   "source": "DdMWyw5IEbd",
+   "date": "2026-09-12",
+   "isNew": false
+  },
+  {
+   "slug": "plate-hlopok-goluboe",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Голубое платье из хлопка",
+    "kz": "Мақтадан көгілдір көйлек"
+   },
+   "price": 45000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Нежно-голубое платье макси из хлопка с длинным рукавом и пышной юбкой.",
+    "kz": "Мақтадан ұзын жеңді, кең етекті нәзік көгілдір ұзын көйлек."
+   },
+   "details": [
+    {
+     "ru": "Хлопок",
+     "kz": "Мақта"
+    }
+   ],
+   "colors": [
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Голубой",
+      "kz": "Көгілдір"
+     },
+     "hex": "#a9c8e8",
+     "photos": [
+      "DcoTw-UIvHV_f2",
+      "DcoTw-UIvHV_f6",
+      "DcoTw-UIvHV_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DcoTw-UIvHV_f2",
+    "DcoTw-UIvHV_f6",
+    "DcoTw-UIvHV_f9"
+   ],
+   "source": "DcoTw-UIvHV",
+   "date": "2026-08-29",
+   "isNew": false
+  },
+  {
+   "slug": "plate-hlopok-biryuzovoe",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Бирюзовое платье в цветочек",
+    "kz": "Гүлді көгілдір-жасыл көйлек"
+   },
+   "price": 45000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье макси из хлопка в мелкий цветок: объёмный рукав и юбка в пол — для тёплых дней.",
+    "kz": "Мақтадан ұсақ гүлді ұзын көйлек: көлемді жең, еденге дейінгі етек — жылы күндерге."
+   },
+   "details": [
+    {
+     "ru": "Хлопок",
+     "kz": "Мақта"
+    }
+   ],
+   "colors": [
+    {
+     "id": "turquoise",
+     "name": {
+      "ru": "Бирюза в цветочек",
+      "kz": "Гүлді көгілдір-жасыл"
+     },
+     "hex": "#5fa9b5",
+     "photos": [
+      "DcbM-XJoPod_f2",
+      "DcbM-XJoPod_f3",
+      "DcbM-XJoPod_f7",
+      "DcbM-XJoPod_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DcbM-XJoPod_f2",
+    "DcbM-XJoPod_f3",
+    "DcbM-XJoPod_f7",
+    "DcbM-XJoPod_f9"
+   ],
+   "source": "DcbM-XJoPod",
+   "date": "2026-08-24",
+   "isNew": false
+  },
+  {
+   "slug": "plate-hlopok-beloe-cvety",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Белое платье в цветочек",
+    "kz": "Гүлді ақ көйлек"
+   },
+   "price": 45000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Лёгкое хлопковое платье макси в разноцветный мелкий цветок с длинным рукавом.",
+    "kz": "Мақтадан түрлі түсті ұсақ гүлді, ұзын жеңді жеңіл ұзын көйлек."
+   },
+   "details": [
+    {
+     "ru": "Хлопок",
+     "kz": "Мақта"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Белый в цветочек",
+      "kz": "Гүлді ақ"
+     },
+     "hex": "#f1ece6",
+     "photos": [
+      "Db8TFyZIRmi_f6",
+      "Db8TFyZIRmi_f7",
+      "Db8TFyZIRmi_f9",
+      "Db8TFyZIRmi_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Db8TFyZIRmi_f6",
+    "Db8TFyZIRmi_f7",
+    "Db8TFyZIRmi_f9",
+    "Db8TFyZIRmi_f3"
+   ],
+   "source": "Db8TFyZIRmi",
+   "date": "2026-08-12",
+   "isNew": false
+  },
+  {
+   "slug": "plate-hlopok-gorchichnoe",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Горчичное платье в цветочек",
+    "kz": "Гүлді қыша түсті көйлек"
+   },
+   "price": 45000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Хлопковое платье макси тёплого горчичного оттенка в мелкий цветок с объёмным рукавом.",
+    "kz": "Мақтадан жылы қыша түсті, ұсақ гүлді, көлемді жеңді ұзын көйлек."
+   },
+   "details": [
+    {
+     "ru": "Хлопок",
+     "kz": "Мақта"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mustard",
+     "name": {
+      "ru": "Горчичный в цветочек",
+      "kz": "Гүлді қыша түсті"
+     },
+     "hex": "#b07a2c",
+     "photos": [
+      "DbVsY4DoegS_f3",
+      "DbVsY4DoegS_f5",
+      "DbVsY4DoegS_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DbVsY4DoegS_f3",
+    "DbVsY4DoegS_f5",
+    "DbVsY4DoegS_f7"
+   ],
+   "source": "DbVsY4DoegS",
+   "date": "2026-07-28",
+   "isNew": false
+  },
+  {
+   "slug": "plate-naturalnyi-hlopok",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Платье из натурального хлопка",
+    "kz": "Табиғи мақтадан көйлек"
+   },
+   "price": 45000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Платье из натурального хлопка с ярким мелким принтом, коротким рукавом и завязками по бокам.",
+    "kz": "Табиғи мақтадан ашық ұсақ өрнекті, қысқа жеңді, бүйірінде байламасы бар көйлек."
+   },
+   "details": [
+    {
+     "ru": "Натуральный хлопок",
+     "kz": "Табиғи мақта"
+    },
+    {
+     "ru": "Шьём по вашим меркам",
+     "kz": "Сіздің өлшеміңізге тігеміз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "multi",
+     "name": {
+      "ru": "Разноцветный принт",
+      "kz": "Түрлі түсті өрнек"
+     },
+     "hex": "#6f6a7a",
+     "photos": [
+      "DbEAuKOqd_I_f1",
+      "DbEAuKOqd_I_f5",
+      "DbEAuKOqd_I_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DbEAuKOqd_I_f1",
+    "DbEAuKOqd_I_f5",
+    "DbEAuKOqd_I_f6"
+   ],
+   "source": "DbEAuKOqd_I",
+   "date": "2026-07-21",
+   "isNew": false
+  },
+  {
+   "slug": "plate-barhat-belyi-vorotnik",
+   "cat": "velvet",
+   "fabric": "velvet",
+   "name": {
+    "ru": "Бархатное платье с белым воротником",
+    "kz": "Ақ жағалы барқыт көйлек"
+   },
+   "price": 115000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье из бархата с белым круглым воротником и объёмными рукавами — главное платье бархатного сезона.",
+    "kz": "Ақ дөңгелек жағалы, көлемді жеңді барқыт көйлек — барқыт маусымының басты көйлегі."
+   },
+   "details": [
+    {
+     "ru": "Бархат",
+     "kz": "Барқыт"
+    },
+    {
+     "ru": "Шьём на заказ",
+     "kz": "Тапсырыспен тігеміз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Красный",
+      "kz": "Қызыл"
+     },
+     "hex": "#7a0f1c",
+     "photos": [
+      "DdjHDTvCJgJ_6",
+      "DdjHDTvCJgJ_7",
+      "DdjHDTvCJgJ_1",
+      "DdjHDTvCJgJ_0"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный",
+      "kz": "Қара"
+     },
+     "hex": "#121212",
+     "photos": [
+      "DdjHDTvCJgJ_4",
+      "DdjHDTvCJgJ_5",
+      "DdjHDTvCJgJ_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DdjHDTvCJgJ_6",
+    "DdjHDTvCJgJ_7",
+    "DdjHDTvCJgJ_1",
+    "DdjHDTvCJgJ_0",
+    "DdjHDTvCJgJ_4",
+    "DdjHDTvCJgJ_5",
+    "DdjHDTvCJgJ_2"
+   ],
+   "source": "DdjHDTvCJgJ",
+   "date": "2026-09-21",
+   "isNew": false
+  },
+  {
+   "slug": "plate-barhat-kruzhevo",
+   "cat": "velvet",
+   "fabric": "velvet",
+   "name": {
+    "ru": "Бархатное платье с кружевом",
+    "kz": "Шілтерлі барқыт көйлек"
+   },
+   "price": 97500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "46",
+    "48"
+   ],
+   "lead": {
+    "ru": "Чёрное бархатное платье с кружевной кокеткой и кружевом на манжетах. В наличии 46/48, шьём во всех размерах.",
+    "kz": "Шілтерлі кокеткасы мен манжеттері бар қара барқыт көйлек. Қоймада 46/48, барлық өлшемде тігеміз."
+   },
+   "details": [
+    {
+     "ru": "В наличии: 46, 48",
+     "kz": "Қоймада: 46, 48"
+    },
+    {
+     "ru": "Шьём во всех размерах",
+     "kz": "Барлық өлшемде тігеміз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный",
+      "kz": "Қара"
+     },
+     "hex": "#111111",
+     "photos": [
+      "DfpRqvzIPH7_f0",
+      "DfpRqvzIPH7_f3",
+      "DfpRqvzIPH7_f6",
+      "DfpRqvzIPH7_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfpRqvzIPH7_f0",
+    "DfpRqvzIPH7_f3",
+    "DfpRqvzIPH7_f6",
+    "DfpRqvzIPH7_f9"
+   ],
+   "source": "DfpRqvzIPH7",
+   "date": "2026-11-12",
+   "isNew": true
+  },
+  {
+   "slug": "plate-barhat-na-zapah-volany",
+   "cat": "velvet",
+   "fabric": "velvet",
+   "name": {
+    "ru": "Платье на запах из бархата с воланами",
+    "kz": "Барқыттан оралма көйлек, волан жағалы"
+   },
+   "price": 97500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "46",
+    "48"
+   ],
+   "lead": {
+    "ru": "Бархатное платье на запах с пышными молочными воланами у ворота — эффектный образ для вечера.",
+    "kz": "Жағасында сүт түсті үлпілдек воландары бар оралма барқыт көйлек — кешке арналған әсерлі образ."
+   },
+   "details": [
+    {
+     "ru": "Размеры: 46, 48",
+     "kz": "Өлшемдері: 46, 48"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный с молочными воланами",
+      "kz": "Сүт түсті воланды қара"
+     },
+     "hex": "#111111",
+     "photos": [
+      "DfOy9looZv4_f1",
+      "DfOy9looZv4_f3",
+      "DfOy9looZv4_f5",
+      "DfOy9looZv4_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfOy9looZv4_f1",
+    "DfOy9looZv4_f3",
+    "DfOy9looZv4_f5",
+    "DfOy9looZv4_f9"
+   ],
+   "source": "DfOy9looZv4",
+   "date": "2026-11-02",
+   "isNew": true
+  },
+  {
+   "slug": "plate-velyur-kruzhevnoi-vorotnik",
+   "cat": "velvet",
+   "fabric": "velour",
+   "name": {
+    "ru": "Велюровое платье с кружевным воротником",
+    "kz": "Шілтер жағалы велюр көйлек"
+   },
+   "price": 65000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Чёрное платье из велюра с большим кружевным воротником, длинным рукавом и юбкой миди.",
+    "kz": "Үлкен шілтер жағалы, ұзын жеңді, миди етекті қара велюр көйлек."
+   },
+   "details": [
+    {
+     "ru": "Велюр",
+     "kz": "Велюр"
+    },
+    {
+     "ru": "Шьём по вашим меркам",
+     "kz": "Сіздің өлшеміңізге тігеміз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный",
+      "kz": "Қара"
+     },
+     "hex": "#111111",
+     "photos": [
+      "DfphAK_IKrc_f0",
+      "DfphAK_IKrc_f3",
+      "DfphAK_IKrc_f6",
+      "DfphAK_IKrc_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfphAK_IKrc_f0",
+    "DfphAK_IKrc_f3",
+    "DfphAK_IKrc_f6",
+    "DfphAK_IKrc_f9"
+   ],
+   "source": "DfphAK_IKrc",
+   "date": "2026-11-12",
+   "isNew": true
+  },
+  {
+   "slug": "kostyum-velyur",
+   "cat": "velvet",
+   "fabric": "velour",
+   "name": {
+    "ru": "Велюровый костюм: рубашка и брюки",
+    "kz": "Велюр костюм: жейде мен шалбар"
+   },
+   "price": 65000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Мягкий велюровый костюм: свободная рубашка и широкие брюки. Тёплый, уютный и очень красивый в свете.",
+    "kz": "Жұмсақ велюр костюм: еркін жейде және кең шалбар. Жылы, жайлы әрі жарықта әдемі жылтырайды."
+   },
+   "details": [
+    {
+     "ru": "Рубашка + брюки",
+     "kz": "Жейде + шалбар"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий",
+      "kz": "Қою көк"
+     },
+     "hex": "#1c1f36",
+     "photos": [
+      "DeteEMno6N__f0",
+      "DeteEMno6N__f2",
+      "DeteEMno6N__f4"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный",
+      "kz": "Қара"
+     },
+     "hex": "#111111",
+     "photos": [
+      "De7Ja40IH-4_f0",
+      "De7Ja40IH-4_f5",
+      "De7Ja40IH-4_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DeteEMno6N__f0",
+    "DeteEMno6N__f2",
+    "DeteEMno6N__f4",
+    "De7Ja40IH-4_f0",
+    "De7Ja40IH-4_f5",
+    "De7Ja40IH-4_f9"
+   ],
+   "source": "DeteEMno6N_",
+   "date": "2026-10-25",
+   "isNew": false
+  },
+  {
+   "slug": "bluzka-barhat-yubka-viskoza",
+   "cat": "velvet",
+   "fabric": "velvet",
+   "name": {
+    "ru": "Бархатная блузка и юбка из вискозы",
+    "kz": "Барқыт блузка және вискоза юбка"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "id": "blouse",
+     "name": {
+      "ru": "Блузка из бархата",
+      "kz": "Барқыт блузка"
+     },
+     "price": 75000,
+     "old": null,
+     "sizes": []
+    },
+    {
+     "id": "skirt",
+     "name": {
+      "ru": "Юбка из итальянской вискозы",
+      "kz": "Италия вискозасынан юбка"
+     },
+     "price": 45000,
+     "old": null,
+     "sizes": []
+    }
+   ],
+   "sizes": [],
+   "lead": {
+    "ru": "Блузка из бархата с баской и юбка-карандаш из итальянской натуральной вискозы — можно взять комплектом или по отдельности.",
+    "kz": "Баскалы барқыт блузка және Италияның табиғи вискозасынан юбка — жиынтықпен де, бөлек те алуға болады."
+   },
+   "details": [
+    {
+     "ru": "Блузка — бархат",
+     "kz": "Блузка — барқыт"
+    },
+    {
+     "ru": "Юбка — натуральная вискоза, Италия",
+     "kz": "Юбка — табиғи вискоза, Италия"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный",
+      "kz": "Қара"
+     },
+     "hex": "#111111",
+     "photos": [
+      "DgZjQunodKd_f0",
+      "DgZjQunodKd_f3",
+      "DgZjQunodKd_f9",
+      "DgZjQunodKd_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DgZjQunodKd_f0",
+    "DgZjQunodKd_f3",
+    "DgZjQunodKd_f9",
+    "DgZjQunodKd_f7"
+   ],
+   "source": "DgZjQunodKd",
+   "date": "2026-12-01",
+   "isNew": true
+  },
+  {
+   "slug": "komplekt-kashemir",
+   "cat": "sets",
+   "fabric": "cashmere",
+   "name": {
+    "ru": "Комплект из кашемира",
+    "kz": "Кашемир жиынтық"
+   },
+   "price": 75000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Тёплый комплект из кашемира: объёмный свитшот и широкие брюки. Мягкий, уютный, на холодный сезон.",
+    "kz": "Кашемирден жылы жиынтық: көлемді свитшот және кең шалбар. Жұмсақ, жайлы, суық маусымға."
+   },
+   "details": [
+    {
+     "ru": "Кашемир",
+     "kz": "Кашемир"
+    },
+    {
+     "ru": "Свитшот + брюки",
+     "kz": "Свитшот + шалбар"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий",
+      "kz": "Қою көк"
+     },
+     "hex": "#1c2030",
+     "photos": [
+      "DfxDaqZIZlR_f3",
+      "DfxDaqZIZlR_f0",
+      "DfxDaqZIZlR_f6",
+      "DfxDaqZIZlR_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfxDaqZIZlR_f3",
+    "DfxDaqZIZlR_f0",
+    "DfxDaqZIZlR_f6",
+    "DfxDaqZIZlR_f8"
+   ],
+   "source": "DfxDaqZIZlR",
+   "date": "2026-11-15",
+   "isNew": true
+  },
+  {
+   "slug": "komplekt-rubashka-bryuki",
+   "cat": "sets",
+   "fabric": "viscose_cotton",
+   "name": {
+    "ru": "Комплект: рубашка и брюки",
+    "kz": "Жиынтық: жейде мен шалбар"
+   },
+   "price": 65000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Наши комплекты: свободная рубашка и широкие брюки — в трёх расцветках.",
+    "kz": "Біздің жиынтықтар: еркін жейде және кең шалбар — үш түсте."
+   },
+   "details": [
+    {
+     "ru": "Рубашка + брюки",
+     "kz": "Жейде + шалбар"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий с принтом",
+      "kz": "Өрнекті қою көк"
+     },
+     "hex": "#1f2436",
+     "photos": [
+      "DdHPUZ_hhqv_f1",
+      "DdHPUZ_hhqv_f2"
+     ]
+    },
+    {
+     "id": "greyblue",
+     "name": {
+      "ru": "Серо-голубой",
+      "kz": "Сұр-көгілдір"
+     },
+     "hex": "#61748a",
+     "photos": [
+      "DdHPUZ_hhqv_f4",
+      "DdHPUZ_hhqv_f5"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный",
+      "kz": "Қара"
+     },
+     "hex": "#121212",
+     "photos": [
+      "DdHPUZ_hhqv_f7",
+      "DdHPUZ_hhqv_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdHPUZ_hhqv_f1",
+    "DdHPUZ_hhqv_f2",
+    "DdHPUZ_hhqv_f4",
+    "DdHPUZ_hhqv_f5",
+    "DdHPUZ_hhqv_f7",
+    "DdHPUZ_hhqv_f8"
+   ],
+   "source": "DdHPUZ_hhqv",
+   "date": "2026-09-10",
+   "isNew": false
+  },
+  {
+   "slug": "dvoika-len-kupra",
+   "cat": "sets",
+   "fabric": "linen_cupra",
+   "name": {
+    "ru": "Двойка из льна с купрой",
+    "kz": "Зығыр мен купрадан екі бөлікті жиынтық"
+   },
+   "price": 85000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Стандарт"
+   ],
+   "lead": {
+    "ru": "Двойка из льна с купрой: свободная блуза и широкие брюки. Ткань с мягким блеском, приятная к телу — в четырёх цветах.",
+    "kz": "Зығыр мен купрадан екі бөлікті жиынтық: еркін блуза және кең шалбар. Жұмсақ жылтыры бар, денеге жағымды мата — төрт түсте."
+   },
+   "details": [
+    {
+     "ru": "Размер стандарт",
+     "kz": "Өлшемі стандарт"
+    },
+    {
+     "ru": "Блуза + брюки",
+     "kz": "Блуза + шалбар"
+    }
+   ],
+   "colors": [
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Пудровый",
+      "kz": "Опа түсті"
+     },
+     "hex": "#dba8ac",
+     "photos": [
+      "DdEtBL7owvI_f0",
+      "DdEtBL7owvI_f2"
+     ]
+    },
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий",
+      "kz": "Қою көк"
+     },
+     "hex": "#1f2448",
+     "photos": [
+      "DdEtBL7owvI_f4"
+     ]
+    },
+    {
+     "id": "yellow",
+     "name": {
+      "ru": "Жёлтый",
+      "kz": "Сары"
+     },
+     "hex": "#ecd477",
+     "photos": [
+      "DdEtBL7owvI_f6"
+     ]
+    },
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневый",
+      "kz": "Қоңыр"
+     },
+     "hex": "#7a4e33",
+     "photos": [
+      "DdEtBL7owvI_f8",
+      "DdEtBL7owvI_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DdEtBL7owvI_f0",
+    "DdEtBL7owvI_f2",
+    "DdEtBL7owvI_f4",
+    "DdEtBL7owvI_f6",
+    "DdEtBL7owvI_f8",
+    "DdEtBL7owvI_f9"
+   ],
+   "source": "DdEtBL7owvI",
+   "date": "2026-09-09",
+   "isNew": false
+  },
+  {
+   "slug": "kostyum-myatnyi",
+   "cat": "sets",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Костюм в ментоловой расцветке",
+    "kz": "Жалбыз түсті костюм"
+   },
+   "price": 82000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Костюм в нежной ментоловой расцветке: удлинённая рубашка и брюки-баллоны. В других расцветках — 57 500 ₸.",
+    "kz": "Нәзік жалбыз түсті костюм: ұзартылған жейде және баллон шалбар. Басқа түстерде — 57 500 ₸."
+   },
+   "details": [
+    {
+     "ru": "В других расцветках — 57 500 ₸",
+     "kz": "Басқа түстерде — 57 500 ₸"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mint",
+     "name": {
+      "ru": "Ментоловый",
+      "kz": "Жалбыз түсті"
+     },
+     "hex": "#c9e2d6",
+     "photos": [
+      "DdyGIxson1L_f1",
+      "DdyGIxson1L_f5",
+      "DdyGIxson1L_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdyGIxson1L_f1",
+    "DdyGIxson1L_f5",
+    "DdyGIxson1L_f8"
+   ],
+   "source": "DdyGIxson1L",
+   "date": "2026-09-27",
+   "isNew": false
+  },
+  {
+   "slug": "zhilet-ruchnoi-vyazki",
+   "cat": "knit",
+   "fabric": "wool",
+   "name": {
+    "ru": "Жилет ручной вязки, рубашка и юбка",
+    "kz": "Қолмен тоқылған жилет, жейде және юбка"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "id": "vest",
+     "name": {
+      "ru": "Жилет ручной вязки",
+      "kz": "Қолмен тоқылған жилет"
+     },
+     "price": 75000,
+     "old": null,
+     "sizes": []
+    },
+    {
+     "id": "shirt",
+     "name": {
+      "ru": "Рубашка из итальянского хлопка",
+      "kz": "Италия мақтасынан жейде"
+     },
+     "price": 45000,
+     "old": null,
+     "sizes": []
+    },
+    {
+     "id": "skirt",
+     "name": {
+      "ru": "Юбка из хлопка",
+      "kz": "Мақтадан юбка"
+     },
+     "price": 29500,
+     "old": null,
+     "sizes": []
+    }
+   ],
+   "sizes": [],
+   "lead": {
+    "ru": "Жилет ручной вязки из шерстяной пряжи с жаккардовым узором, рубашка в полоску из итальянского хлопка и пышная юбка из хлопка. Каждую вещь можно взять отдельно.",
+    "kz": "Жүн жіптен қолмен тоқылған жаккард өрнекті жилет, Италия мақтасынан жолақты жейде және мақтадан үлпілдек юбка. Әр затты бөлек алуға болады."
+   },
+   "details": [
+    {
+     "ru": "Жилет — шерсть, ручная вязка",
+     "kz": "Жилет — жүн, қолмен тоқылған"
+    },
+    {
+     "ru": "Вяжем на заказ",
+     "kz": "Тапсырыспен тоқимыз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "multi",
+     "name": {
+      "ru": "Жаккард",
+      "kz": "Жаккард"
+     },
+     "hex": "#c9a36a",
+     "photos": [
+      "DeUB1XlIoP4_f1",
+      "DeUB1XlIoP4_f2",
+      "DeUB1XlIoP4_f5",
+      "DeUB1XlIoP4_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DeUB1XlIoP4_f1",
+    "DeUB1XlIoP4_f2",
+    "DeUB1XlIoP4_f5",
+    "DeUB1XlIoP4_f9"
+   ],
+   "source": "DeUB1XlIoP4",
+   "date": "2026-10-10",
+   "isNew": false
+  },
+  {
+   "slug": "kardigan-ruchnoi-vyazki",
+   "cat": "knit",
+   "fabric": "wool",
+   "name": {
+    "ru": "Кардиган ручной вязки и платье из хлопка",
+    "kz": "Қолмен тоқылған кардиган және мақта көйлек"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "id": "cardigan",
+     "name": {
+      "ru": "Кардиган ручной вязки",
+      "kz": "Қолмен тоқылған кардиган"
+     },
+     "price": 85000,
+     "old": null,
+     "sizes": []
+    },
+    {
+     "id": "dress",
+     "name": {
+      "ru": "Платье из хлопка",
+      "kz": "Мақтадан көйлек"
+     },
+     "price": 45000,
+     "old": null,
+     "sizes": []
+    }
+   ],
+   "sizes": [],
+   "lead": {
+    "ru": "Чёрный кардиган ручной вязки с вышитыми цветами и лёгкое платье из хлопка в мелкий цветок.",
+    "kz": "Гүл кестеленген қолмен тоқылған қара кардиган және мақтадан ұсақ гүлді жеңіл көйлек."
+   },
+   "details": [
+    {
+     "ru": "Кардиган — ручная вязка",
+     "kz": "Кардиган — қолмен тоқылған"
+    },
+    {
+     "ru": "Вяжем на заказ",
+     "kz": "Тапсырыспен тоқимыз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный с цветами",
+      "kz": "Гүлді қара"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Ddd50Hlof0X_f0",
+      "Ddd50Hlof0X_f4",
+      "Ddd50Hlof0X_f7",
+      "Ddd50Hlof0X_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddd50Hlof0X_f0",
+    "Ddd50Hlof0X_f4",
+    "Ddd50Hlof0X_f7",
+    "Ddd50Hlof0X_f9"
+   ],
+   "source": "Ddd50Hlof0X",
+   "date": "2026-09-19",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "cotton": {
+   "ru": "Хлопок",
+   "kz": "Мақта"
+  },
+  "it_cotton": {
+   "ru": "Итальянский хлопок",
+   "kz": "Италия мақтасы"
+  },
+  "it_viscose": {
+   "ru": "Итальянская вискоза",
+   "kz": "Италия вискозасы"
+  },
+  "viscose_cotton": {
+   "ru": "Вискоза и хлопок",
+   "kz": "Вискоза мен мақта"
+  },
+  "it_silk": {
+   "ru": "Итальянский шёлк",
+   "kz": "Италия жібегі"
+  },
+  "it_linen": {
+   "ru": "Итальянский лён",
+   "kz": "Италия зығыры"
+  },
+  "linen_cupra": {
+   "ru": "Лён и купра",
+   "kz": "Зығыр мен купра"
+  },
+  "cotton_cupra": {
+   "ru": "Хлопок и купра",
+   "kz": "Мақта мен купра"
+  },
+  "cotton_silk": {
+   "ru": "Хлопок и шёлк",
+   "kz": "Мақта мен жібек"
+  },
+  "chiffon": {
+   "ru": "Шифон",
+   "kz": "Шифон"
+  },
+  "crepe_chiffon": {
+   "ru": "Итальянский креп-шифон",
+   "kz": "Италия креп-шифоны"
+  },
+  "velvet": {
+   "ru": "Бархат",
+   "kz": "Барқыт"
+  },
+  "velour": {
+   "ru": "Велюр",
+   "kz": "Велюр"
+  },
+  "cashmere": {
+   "ru": "Кашемир",
+   "kz": "Кашемир"
+  },
+  "wool": {
+   "ru": "Шерсть, ручная вязка",
+   "kz": "Жүн, қолмен тоқылған"
+  }
+ },
+ "ed": {
+  "DcqMhjWiDCe_0": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_1": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_2": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_3": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_4": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_5": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_6": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_7": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_8": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_9": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_10": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_11": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_12": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_13": [
+   1200,
+   1600
+  ],
+  "DcqMhjWiDCe_14": [
+   1200,
+   1600
+  ],
+  "Db8LCRmoit5_f5": [
+   720,
+   1280
+  ],
+  "DcoS78uI-Sn_f5": [
+   720,
+   1280
+  ],
+  "DbiPMeCoTIh_f6": [
+   720,
+   1280
+  ],
+  "DgXtrJDoKkj_f2": [
+   720,
+   1280
+  ],
+  "DfOy9looZv4_f5": [
+   720,
+   1280
+  ],
+  "DdMWRJ4oQDC_f5": [
+   720,
+   1280
+  ],
+  "DdjHDTvCJgJ_7": [
+   1200,
+   1600
+  ],
+  "DdywLnuo2_w_f5": [
+   720,
+   1280
+  ],
+  "DgXtew0CMQT_0": [
+   1200,
+   1600
+  ]
+ }
+}
